@@ -1,0 +1,8 @@
+# OpenCode local config — contains a live API key, never commit
+opencode.json
+opencode.zip
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.log

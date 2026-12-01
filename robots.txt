@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Demo-only transactional pages
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /order-confirmation.html
+
+Sitemap: http://localhost/demo/Rathi_Creation_Mecheri/sitemap.xml
