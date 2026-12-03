@@ -6,4 +6,4 @@ Disallow: /cart.html
 Disallow: /checkout.html
 Disallow: /order-confirmation.html
 
-Sitemap: http://localhost/demo/Rathi_Creation_Mecheri/sitemap.xml
+Sitemap: https://rathicreation.vercel.app/sitemap.xml

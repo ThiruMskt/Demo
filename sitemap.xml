@@ -1,97 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/index.html</loc>
+        <loc>https://rathicreation.vercel.app/index.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/shop.html</loc>
+        <loc>https://rathicreation.vercel.app/shop.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/shop.html?category=bridal</loc>
+        <loc>https://rathicreation.vercel.app/shop.html?category=bridal</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/shop.html?category=festive</loc>
+        <loc>https://rathicreation.vercel.app/shop.html?category=festive</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/shop.html?category=casual</loc>
+        <loc>https://rathicreation.vercel.app/shop.html?category=casual</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/about.html</loc>
+        <loc>https://rathicreation.vercel.app/about.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/contact.html</loc>
+        <loc>https://rathicreation.vercel.app/contact.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-meenakshi-bridal-lehenga.html</loc>
+        <loc>https://rathicreation.vercel.app/product-meenakshi-bridal-lehenga.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-kalyani-bridal-saree.html</loc>
+        <loc>https://rathicreation.vercel.app/product-kalyani-bridal-saree.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-aadhira-bridal-ensemble.html</loc>
+        <loc>https://rathicreation.vercel.app/product-aadhira-bridal-ensemble.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-kanmani-festive-saree.html</loc>
+        <loc>https://rathicreation.vercel.app/product-kanmani-festive-saree.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-thenmozhi-festive-saree.html</loc>
+        <loc>https://rathicreation.vercel.app/product-thenmozhi-festive-saree.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-roja-silk-saree.html</loc>
+        <loc>https://rathicreation.vercel.app/product-roja-silk-saree.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-ilaya-kurta-set.html</loc>
+        <loc>https://rathicreation.vercel.app/product-ilaya-kurta-set.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-vaani-everyday-saree.html</loc>
+        <loc>https://rathicreation.vercel.app/product-vaani-everyday-saree.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>http://localhost/demo/Rathi_Creation_Mecheri/product-nila-coord-set.html</loc>
+        <loc>https://rathicreation.vercel.app/product-nila-coord-set.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
